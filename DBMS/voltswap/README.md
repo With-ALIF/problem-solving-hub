@@ -15,6 +15,15 @@ A PostgreSQL database system for **VoltSwap Dhaka**, an automated smart battery-
 
 ---
 
+## 🌐 Live Web Documentation
+
+- **Live Site:** [https://voltswap2026.netlify.app/](https://voltswap2026.netlify.app/)
+- Comprehensive interactive overview, 15 business rules matrix, live ERD, 23-table schema dictionary, and PostgreSQL query results.
+
+---
+
+
+
 ## 🚀 Setup & Execution
 
 Run the scripts in PostgreSQL using `psql`:

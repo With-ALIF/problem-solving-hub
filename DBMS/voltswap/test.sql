@@ -341,3 +341,4 @@ JOIN driver d ON s.driver_id = d.driver_id
 WHERE s.returned_battery_serial = 'VS-B-00917' 
    OR s.issued_battery_serial = 'VS-B-00917'
 ORDER BY s.swap_timestamp ASC;
+
