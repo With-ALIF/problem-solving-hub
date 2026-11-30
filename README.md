@@ -160,15 +160,15 @@ The table below is automatically updated on every push via `GitHub Actions` base
     </tr>
     <tr>
       <td>SQL</td>
-      <td align="center">18</td>
+      <td align="center">16</td>
     </tr>
     <tr>
       <td>Python</td>
-      <td align="center">1</td>
+      <td align="center">0</td>
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center"><b>21</b></td>
+      <td align="center"><b>18</b></td>
     </tr>
   </tbody>
 </table>
